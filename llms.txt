@@ -1,0 +1,15 @@
+# @tszzl (roon) — tweet archive
+
+> Complete public tweet archive of @tszzl (roon): 51350 posts from 2014-02-01 to 2025-10-15. Retweets excluded; 115 long-form posts included in full. fellow creators the creator seeks
+
+## Full text
+- [Complete corpus (plain text)](https://tweets.roonscape.ai/corpus.txt): every post, chronological, with dates and permalinks.
+
+## Browse
+- [Home / index](https://tweets.roonscape.ai/): profile, stats, most-liked posts, page index.
+- [Long-form notes](https://tweets.roonscape.ai/notes.html): the 115 long-form essays in full.
+- Paginated posts: https://tweets.roonscape.ai/p/1.html through https://tweets.roonscape.ai/p/103.html (500 per page, oldest first).
+
+## Notes
+- Source: official X/Twitter data export. Permalinks point to x.com/tszzl/status/<id>.
+- Retweets are excluded. Deleted tweets are excluded.
