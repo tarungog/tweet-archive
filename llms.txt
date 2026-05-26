@@ -3,7 +3,9 @@
 > Complete public tweet archive of @tszzl (roon): 51350 posts from 2014-02-01 to 2025-10-15. Retweets excluded; 115 long-form posts included in full. fellow creators the creator seeks
 
 ## Full text
-- [Complete corpus (plain text)](https://tweets.roonscape.ai/corpus.txt): every post, chronological, with dates and permalinks.
+- [Clean prose corpus](https://tweets.roonscape.ai/prose.txt): every post as continuous plain text, no metadata — best for reading and ingestion.
+- [Complete corpus](https://tweets.roonscape.ai/corpus.txt): every post with dates, permalinks, and engagement counts.
+- [Long-form essays](https://tweets.roonscape.ai/notes.txt): the 115 long-form posts as clean continuous text.
 
 ## Browse
 - [Home / index](https://tweets.roonscape.ai/): profile, stats, most-liked posts, page index.
